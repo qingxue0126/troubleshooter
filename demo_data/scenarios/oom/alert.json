@@ -1,0 +1,14 @@
+{
+  "event_id": "evt-order-001",
+  "service_name": "order-service",
+  "alert_type": "oom",
+  "severity": "CRITICAL",
+  "environment": "production",
+  "endpoint": "/api/orders/create",
+  "trace_id": null,
+  "error_message": "Java heap space OutOfMemoryError",
+  "occurred_at": "2026-07-10T12:05:00+00:00",
+  "labels": {
+    "scenario": "oom"
+  }
+}

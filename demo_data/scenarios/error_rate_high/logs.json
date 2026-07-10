@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-07-10T12:15:00+00:00",
+      "level": "ERROR",
+      "message": "NullPointerException in UserController after v2.3.1 rollout",
+      "endpoint": "/api/users/profile"
+    },
+    {
+      "timestamp": "2026-07-10T12:14:55+00:00",
+      "level": "ERROR",
+      "message": "ParameterCompatibilityException: missing field profileVersion",
+      "endpoint": "/api/users/profile"
+    }
+  ]
+}

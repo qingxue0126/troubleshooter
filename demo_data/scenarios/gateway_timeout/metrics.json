@@ -1,0 +1,7 @@
+{
+  "metrics": [
+    {"name": "service_latency", "value": 1200, "unit": "ms", "time_range": "last 30m"},
+    {"name": "service_qps", "value": 100, "unit": "req/s", "time_range": "last 30m"},
+    {"name": "service_error_rate", "value": 0.02, "unit": "ratio", "time_range": "last 30m"}
+  ]
+}

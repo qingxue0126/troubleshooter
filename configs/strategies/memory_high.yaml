@@ -1,0 +1,14 @@
+strategy_id: memory_high
+alert_types:
+  - memory_high
+allowed_tools:
+  - query_metrics
+  - query_logs
+default_metrics:
+  - container_memory
+  - gc_count
+log_keywords:
+  - memory
+trace_policy: never
+confidence_penalty: 0.0
+requires_human_confirmation: true

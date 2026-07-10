@@ -1,0 +1,39 @@
+environments:
+  production:
+    aliases:
+      - prod
+      - prd
+      - production
+      - 生产
+    log_env: PROD
+    metric_env: prod-proxy
+    trace_env: prod
+  pre:
+    aliases:
+      - pre
+      - staging
+      - 预发
+    log_env: PRE
+    metric_env: pre-proxy
+    trace_env: pre
+  test:
+    aliases:
+      - test
+      - t1
+      - 测试
+    log_env: TEST
+    metric_env: test-proxy
+    trace_env: test
+  oa:
+    aliases:
+      - oa
+    log_env: OA
+    metric_env: oa-proxy
+    trace_env: oa
+  hwyun:
+    aliases:
+      - hwyun
+      - hw
+    log_env: HWYUN
+    metric_env: hwyun-proxy
+    trace_env: hwyun

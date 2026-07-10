@@ -1,0 +1,18 @@
+strategy_id: interface_timeout
+alert_types:
+  - interface_timeout
+allowed_tools:
+  - query_logs
+  - query_metrics
+  - query_endpoint_errors
+  - query_trace
+default_metrics:
+  - service_latency
+  - service_qps
+  - service_error_rate
+log_keywords:
+  - timeout
+  - TimeoutException
+trace_policy: conditional
+confidence_penalty: 0.0
+requires_human_confirmation: true

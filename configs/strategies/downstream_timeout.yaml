@@ -1,0 +1,16 @@
+strategy_id: downstream_timeout
+alert_types:
+  - downstream_timeout
+allowed_tools:
+  - query_trace
+  - query_metrics
+  - query_logs
+default_metrics:
+  - downstream_latency
+  - service_latency
+log_keywords:
+  - downstream
+  - timeout
+trace_policy: always
+confidence_penalty: 0.0
+requires_human_confirmation: true

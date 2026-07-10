@@ -1,0 +1,14 @@
+strategy_id: qps_spike
+alert_types:
+  - qps_spike
+allowed_tools:
+  - query_metrics
+  - query_logs
+default_metrics:
+  - service_qps
+  - service_latency
+log_keywords:
+  - traffic
+trace_policy: never
+confidence_penalty: 0.0
+requires_human_confirmation: true

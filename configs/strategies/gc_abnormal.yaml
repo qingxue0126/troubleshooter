@@ -1,0 +1,16 @@
+strategy_id: gc_abnormal
+alert_types:
+  - gc_abnormal
+allowed_tools:
+  - query_metrics
+  - query_logs
+default_metrics:
+  - gc_count
+  - gc_rt
+  - container_memory
+log_keywords:
+  - GC
+  - Full GC
+trace_policy: never
+confidence_penalty: 0.0
+requires_human_confirmation: true

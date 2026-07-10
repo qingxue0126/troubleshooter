@@ -1,0 +1,15 @@
+strategy_id: mq_backlog
+alert_types:
+  - mq_backlog
+allowed_tools:
+  - query_metrics
+  - query_logs
+default_metrics:
+  - mq_backlog
+  - consumer_lag
+log_keywords:
+  - backlog
+  - lag
+trace_policy: never
+confidence_penalty: 0.0
+requires_human_confirmation: true

@@ -1,0 +1,20 @@
+{
+  "endpoint_errors": {
+    "/api/opinion/list": [
+      {
+        "timestamp": "2026-07-10T12:00:00+00:00",
+        "level": "ERROR",
+        "message": "gateway timeout",
+        "endpoint": "/api/opinion/list",
+        "trace_id": "trace-gateway-001"
+      },
+      {
+        "timestamp": "2026-07-10T12:00:00+00:00",
+        "level": "ERROR",
+        "message": "gateway timeout duplicate",
+        "endpoint": "/api/opinion/list",
+        "trace_id": "trace-gateway-001"
+      }
+    ]
+  }
+}

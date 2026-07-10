@@ -1,0 +1,14 @@
+{
+  "event_id": "evt-payment-001",
+  "service_name": "payment-service",
+  "alert_type": "rt_spike",
+  "severity": "WARNING",
+  "environment": "production",
+  "endpoint": "/api/payments/charge",
+  "trace_id": "trace-payment-001",
+  "error_message": "payment latency spike detected",
+  "occurred_at": "2026-07-10T12:10:00+00:00",
+  "labels": {
+    "scenario": "rt_spike"
+  }
+}

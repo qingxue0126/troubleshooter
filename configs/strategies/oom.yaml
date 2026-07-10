@@ -1,0 +1,16 @@
+strategy_id: oom
+alert_types:
+  - oom
+allowed_tools:
+  - query_metrics
+  - query_logs
+default_metrics:
+  - container_memory
+  - gc_count
+  - gc_rt
+log_keywords:
+  - OutOfMemoryError
+  - heap
+trace_policy: never
+confidence_penalty: 0.0
+requires_human_confirmation: true

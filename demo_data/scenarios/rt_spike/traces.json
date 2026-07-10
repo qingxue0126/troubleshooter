@@ -1,0 +1,12 @@
+{
+  "traces": {
+    "trace-payment-001": {
+      "service_name": "payment-service",
+      "total_duration_ms": 900.0,
+      "spans": [
+        {"name": "payment-service", "duration_ms": 100.0, "percentage": 11.1, "status": "OK"},
+        {"name": "downstream-billing", "duration_ms": 780.0, "percentage": 86.7, "status": "SLOW"}
+      ]
+    }
+  }
+}

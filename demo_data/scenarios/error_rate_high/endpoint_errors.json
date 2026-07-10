@@ -1,0 +1,12 @@
+{
+  "endpoint_errors": {
+    "/api/users/profile": [
+      {
+        "timestamp": "2026-07-10T12:15:00+00:00",
+        "level": "ERROR",
+        "message": "NullPointerException in UserController",
+        "endpoint": "/api/users/profile"
+      }
+    ]
+  }
+}

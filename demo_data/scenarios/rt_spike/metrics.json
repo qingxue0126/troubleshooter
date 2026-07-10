@@ -1,0 +1,7 @@
+{
+  "metrics": [
+    {"name": "service_latency", "value": 850, "unit": "ms", "time_range": "last 30m"},
+    {"name": "downstream_latency", "value": 780, "unit": "ms", "time_range": "last 30m"},
+    {"name": "service_qps", "value": 220, "unit": "req/s", "time_range": "last 30m"}
+  ]
+}

@@ -1,0 +1,16 @@
+strategy_id: db_pool_exhausted
+alert_types:
+  - db_pool_exhausted
+allowed_tools:
+  - query_logs
+  - query_metrics
+  - query_trace
+default_metrics:
+  - db_connection_active
+  - service_error_rate
+log_keywords:
+  - connection pool
+  - SQLException
+trace_policy: conditional
+confidence_penalty: 0.0
+requires_human_confirmation: true

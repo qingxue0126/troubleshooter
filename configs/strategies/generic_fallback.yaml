@@ -1,0 +1,14 @@
+strategy_id: generic_fallback
+alert_types: []
+allowed_tools:
+  - query_logs
+  - query_metrics
+  - query_trace
+default_metrics:
+  - service_error_rate
+  - service_latency
+  - service_qps
+log_keywords: []
+trace_policy: conditional
+confidence_penalty: 0.2
+requires_human_confirmation: true

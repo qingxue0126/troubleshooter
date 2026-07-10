@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-07-10T12:10:00+00:00",
+      "level": "WARN",
+      "message": "downstream billing latency elevated",
+      "trace_id": "trace-payment-001"
+    }
+  ]
+}

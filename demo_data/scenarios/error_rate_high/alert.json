@@ -1,0 +1,15 @@
+{
+  "event_id": "evt-user-001",
+  "service_name": "user-service",
+  "alert_type": "error_rate_high",
+  "severity": "CRITICAL",
+  "environment": "production",
+  "endpoint": "/api/users/profile",
+  "trace_id": null,
+  "error_message": "error rate exceeded threshold after deployment",
+  "occurred_at": "2026-07-10T12:15:00+00:00",
+  "labels": {
+    "scenario": "error_rate_high",
+    "deployment_version": "v2.3.1"
+  }
+}

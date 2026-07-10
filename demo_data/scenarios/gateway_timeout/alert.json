@@ -1,0 +1,14 @@
+{
+  "event_id": "evt-gateway-001",
+  "service_name": "gateway-service",
+  "alert_type": "interface_timeout",
+  "severity": "WARNING",
+  "environment": "production",
+  "endpoint": "/api/opinion/list",
+  "trace_id": null,
+  "error_message": "gateway interface timeout after 30s",
+  "occurred_at": "2026-07-10T12:00:00+00:00",
+  "labels": {
+    "scenario": "gateway_timeout"
+  }
+}

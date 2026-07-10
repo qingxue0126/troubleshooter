@@ -1,0 +1,7 @@
+{
+  "metrics": [
+    {"name": "container_memory", "value": 96, "unit": "percent", "time_range": "last 30m"},
+    {"name": "gc_count", "value": 58, "unit": "count", "time_range": "last 30m"},
+    {"name": "gc_rt", "value": 1200, "unit": "ms", "time_range": "last 30m"}
+  ]
+}

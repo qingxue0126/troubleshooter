@@ -1,0 +1,15 @@
+strategy_id: error_rate_high
+alert_types:
+  - error_rate_high
+allowed_tools:
+  - query_logs
+  - query_metrics
+default_metrics:
+  - service_error_rate
+  - service_qps
+log_keywords:
+  - Exception
+  - ERROR
+trace_policy: never
+confidence_penalty: 0.0
+requires_human_confirmation: true

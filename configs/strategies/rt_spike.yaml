@@ -1,0 +1,16 @@
+strategy_id: rt_spike
+alert_types:
+  - rt_spike
+allowed_tools:
+  - query_metrics
+  - query_trace
+  - query_logs
+default_metrics:
+  - service_latency
+  - downstream_latency
+  - percentile_rt
+log_keywords:
+  - slow
+trace_policy: always
+confidence_penalty: 0.0
+requires_human_confirmation: true

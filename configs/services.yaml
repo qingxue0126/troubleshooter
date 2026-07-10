@@ -1,0 +1,32 @@
+services:
+  gateway-service:
+    allowed_tools:
+      - query_logs
+      - query_metrics
+      - query_trace
+      - query_endpoint_errors
+    allowed_endpoints:
+      - /api/opinion/list
+      - /api/*
+  order-service:
+    allowed_tools:
+      - query_logs
+      - query_metrics
+    allowed_endpoints:
+      - /api/orders/create
+      - /api/orders/*
+  payment-service:
+    allowed_tools:
+      - query_logs
+      - query_metrics
+      - query_trace
+    allowed_endpoints:
+      - /api/payments/charge
+  user-service:
+    allowed_tools:
+      - query_logs
+      - query_metrics
+      - query_endpoint_errors
+    allowed_endpoints:
+      - /api/users/profile
+      - /api/users/*

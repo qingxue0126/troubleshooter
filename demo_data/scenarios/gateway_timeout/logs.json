@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "timestamp": "2026-07-10T12:00:00+00:00",
+      "level": "ERROR",
+      "message": "upstream timeout after 30000ms",
+      "endpoint": "/api/opinion/list",
+      "trace_id": "trace-gateway-001"
+    }
+  ]
+}
